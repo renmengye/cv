@@ -968,6 +968,64 @@ publications:
     arxiv: "https://arxiv.org/abs/2501.06848"
     html: "https://arxiv.org/html/2501.06848"
   type: conference
+- key: patent_US12726799B2
+  title: Systems and methods for mitigating vehicle pose error across an aggregated feature map
+  authors:
+  - Nicholas Baskar Vadivelu
+  - Mengye Ren
+  - Xuanyuan Tu
+  - Raquel Urtasun
+  - Jingkang Wang
+  patent_number: "US 12,726,799 B2"
+  year: 2026
+  on_website: false
+  authors_short:
+  - NB Vadivelu
+  - M Ren
+  - X Tu
+  - R Urtasun
+  - J Wang
+  type: patent
+- key: patent_US12626589B2
+  title: Systems and methods for simulating traffic scenes
+  authors:
+  - Shuhan Tan
+  - Kelvin Ka Wing Wong
+  - Shenlong Wang
+  - Sivabalan Manivasagam
+  - Mengye Ren
+  - Raquel Urtasun
+  patent_number: "US 12,626,589 B2"
+  year: 2026
+  on_website: false
+  authors_short:
+  - S Tan
+  - KKW Wong
+  - S Wang
+  - S Manivasagam
+  - M Ren
+  - R Urtasun
+  type: patent
+- key: patent_US12625495B2
+  title: Jointly learnable behavior and trajectory planning for autonomous vehicles
+  authors:
+  - Raquel Urtasun
+  - Yen-Chen Lin
+  - Andrei Pokrovsky
+  - Mengye Ren
+  - Abbas Sadat
+  - Ersin Yumer
+  patent_number: "US 12,625,495 B2"
+  year: 2026
+  on_website: false
+  authors_short:
+  - R Urtasun
+  - Y-C Lin
+  - A Pokrovsky
+  - M Ren
+  - A Sadat
+  - E Yumer
+  type: patent
 - key: patent_US12214801B2
   title: Generating autonomous vehicle testing data through perturbations and adversarial loss functions
   authors:
