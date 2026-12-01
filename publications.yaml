@@ -21,6 +21,7 @@ publications:
   on_website: true
   webpage_path: null
   links:
+    arxiv: "https://arxiv.org/abs/2611.35007"
     webpage: "https://agenticlearning.ai/content-geometry-tradeoff/"
     pdf: "https://cdn.agenticlearning.ai/25c41dcbc4b7a11e/content-geometry-tradeoff-2026.pdf"
     html: "https://agenticlearning.ai/research/content-geometry-tradeoff#full-paper"
