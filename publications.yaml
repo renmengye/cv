@@ -59,9 +59,15 @@ publications:
   month: 4
   note: null
   selected: false
-  on_website: false
+  on_website: true
   webpage_path: null
-  links: {}
+  links:
+    arxiv: "https://arxiv.org/abs/2612.31736"
+    webpage: "https://agenticlearning.ai/canonical/"
+    code: "https://github.com/agentic-learning-ai-lab/canonical"
+    dataset: "https://huggingface.co/datasets/agentic-learning-ai-lab/canonical"
+    pdf: "https://cdn.agenticlearning.ai/78fc7125843d5d20/canonical-2026.pdf"
+    html: "https://agenticlearning.ai/research/canonical#full-paper"
 - key: yun2027raise
   type: conference
   title: "RAISE: Loss-aware, direction-free retrieval over hierarchical documents"
@@ -435,7 +441,7 @@ publications:
   month: 6
   note: null
   selected: false
-  on_website: true
+  on_website: false
   webpage_path: null
   links: {}
 - key: dai2026aligning
